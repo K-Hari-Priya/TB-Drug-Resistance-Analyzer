@@ -1,0 +1,37 @@
+# Large sequence files
+bvbrc_sequences/
+*.fasta
+*.fasta.clstr
+*.gb
+Miniconda3-latest-Linux-x86_64.sh
+
+# TB-Profiler outputs
+tbprofiler_results/
+
+# Large CSV files
+dnabert_all.csv
+dnabert_bvbrc.csv
+final_features_all.csv
+final_bvbrc_features.csv
+bvbrc_amr_labels.csv
+bvbrc_amr_clean.csv
+bvbrc_sampled_labels.csv
+bvbrc_seq_features.csv
+sequence_features_all.csv
+ml_results.csv
+final_ml_results.csv
+final_ml_with_mutations.py
+final_ml_v2.py
+train_ml.py
+
+# Label attempts (not used)
+labels.csv
+labels_final.csv
+labels_genbank.csv
+
+# Error logs
+*.errlog.txt
+
+# Python cache
+__pycache__/
+*.pyc

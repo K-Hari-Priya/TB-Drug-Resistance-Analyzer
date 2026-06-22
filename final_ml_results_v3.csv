@@ -1,0 +1,5 @@
+Model,CV_Accuracy,CV_F1,CV_ROC_AUC,Test_Accuracy,Test_F1,Test_ROC_AUC
+Random Forest,85%,0.82,0.91,90%,0.87,0.96
+XGBoost,81%,0.78,0.85,83%,0.76,0.91
+Gradient Boosting,81%,0.78,0.87,90%,0.87,0.92
+Decision Tree,85%,0.83,0.86,90%,0.87,0.88
